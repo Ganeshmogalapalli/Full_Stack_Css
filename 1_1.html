@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title style="font-size: medium;">CSS Selectors & Basic Styling</title>
+    <style>
+        h2::before {
+    content: "😊";
+    color: darkgreen;
+    margin-right: 6px;
+}
+        p{
+            color: dimgray;
+            font-size: medium;
+            font-style: italic;
+            text-align: left;
+        }
+        p::first-letter {
+                font-size: 28px;
+                font-weight: bold;
+                color: darkgreen;
+            }
+        #Footer{
+            text-align: center;
+            background-color: aqua;
+            font-weight: bold;
+            font-family: cursive;
+        }
+        .Fruit{
+            background-color:cadetblue;
+            font-family: 'Times New Roman';
+            font-size: medium;
+            font-style: oblique;
+            font-size-adjust: inherit;
+
+        }
+        .Name{
+            background-color:darkgray;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: large;
+            font-size-adjust: inherit;
+
+        }
+        li:hover {
+                background-color: gold;
+                cursor: pointer;
+            }
+        li:nth-child(even){
+            background-color:aqua;
+            font-size: medium;
+        }
+        a[target="_blank"] {
+                display: inline-block;
+                margin-top: 12px;
+                margin-right: 10px;
+                padding: 8px 14px;
+                text-decoration: none;
+                font-weight: bold;
+                border-radius: 5px;
+            }
+
+            a[href*="google"] {
+                background-color: #e8f0fe;
+                color: #1a73e8;
+                border: 1px solid #1a73e8;
+            }
+
+            a[href*="youtube"] {
+                background-color: #fce8e6;
+                color: #d93025;
+                border: 1px solid #d93025;
+            }
+            a:hover{
+                background-color: burlywood;
+                cursor: pointer;
+            }
+    </style>
+    
+    </head>
+    <body>
+        <h1>Unorthodox & Unplayable</h1>
+        <h2>Cricket’s Strangest Footnotes</h2>
+        <h3>Numbers Nobody Talks About</h3>
+
+        <p>Cricket is a bat-and-ball sport played between two teams of 11 players on a large oval field, centered around a 22-yard pitch with wickets at both ends</p>
+        <p>Cricket teaches focus, fitness, and teamwork with every single ball. Players learn to stay calm even when a match goes down to the final over</p>
+        <p>fast-paced T20 leagues and women's cricket are bringing millions of new fans to the game</p>
+
+        <h1>Different types of lists</h1>
+        <h2>1.Ordered List</h2>
+        <br>
+    <ol>
+        <li class="Fruit">Apple</li>
+        <li class="Fruit">Bannana</li>
+        <li class="Fruit">Mango</li>
+    </ol>
+    <h2>2.Unordered List</h2>
+    <ul>
+        <li class="Name">Ganesh</li>
+        <li class="Name">Pranay</li>
+        <li class="Name">Java</li>
+    </ul>
+    <h2>3.Nested Lists</h2>
+    <ul>
+  <li>Frontend
+    <ol>
+      <li>HTML</li>
+      <li>CSS</li>
+    </ol>
+  </li>
+  <li>Backend
+  </li>
+</ul>
+    <div id="Footer">
+        <h2>Unique Div Section</h2>
+        <p>
+            This paragraph is inside a div element with unique id
+    </p>
+    </div>
+    <a href="https://www.google.com/", target="_blank">Click Here to open Google</a>
+    <a href="https://www.youtube.com/", target="_blank">Click Here to open Youtube</a>
+        </body>
+</html>
