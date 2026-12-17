@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>CSS Box Model & Layout Fundamentals</title>
+    <style>
+        .cointainer{
+            display: flex;
+            gap: 10px;  
+            padding: 25px;
+            margin: 20px;
+            
+           
+        }
+        .box {
+      width: 150px;
+      height: 150px;
+      padding: 15px;
+      border-width: 4px;
+      border-style: solid;
+       vertical-align: top;
+      display:inline-block;
+    }
+        .one{
+            text-align: center;
+            border-color: aqua;
+            font-style: italic;
+            background-color: cornflowerblue;
+            border-radius: 10px;
+            box-sizing: border-box;
+
+        }
+    .two{
+        text-decoration: dotted;
+        text-align: center;
+        background-color: azure;
+        font-style: initial;
+        border-color: coral;
+        border-radius: 10px;
+       box-sizing: content-box;
+    }
+    
+    .three{
+        text-align: center;
+        font-weight: bold;
+        font-style: italic;
+        background-color: cadetblue;
+        border-color: blanchedalmond;
+        border-radius: 10px;
+        box-sizing: border-box;
+        
+    }
+    </style>
+    </head>
+
+
+    <body>
+    <div class="cointainer">
+        <div class="box one">Div1</div>
+        <div class="box two">Div2</div>
+        <div class="box three">Div3</div>
+    </div>
+    </body>
+</html>
